@@ -1,0 +1,14 @@
+Task 3: AGENTS.md Creation - Verification Evidence
+===================================================
+
+File: /Users/joey/Sites/MolaMola/AGENTS.md
+Line count: 46 lines (under 150 limit)
+Sensitive data check: PASS (grep hit was constraint text "No sensitive credentials (SSN, EIN, bank passwords, API keys) in plain text" - not actual data)
+
+Sections included:
+- Business Context (LLC details, revenue model, current client)
+- Directory Structure (beancount/, plans/, documents/, compliance/, banking/)
+- Beancount Conventions (currency, naming, Expenses:Review pattern, separation)
+- Key Constraints (no credentials, no fake data, business/personal separation)
+- Current Priorities (May 2026: Florida LLC, Chase banking, business plan, Beancount)
+- Reference (personal BeanHub path for patterns)

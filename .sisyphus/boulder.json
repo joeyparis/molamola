@@ -1,0 +1,23 @@
+{
+  "active_plan": "/Users/joey/Sites/MolaMola/.sisyphus/plans/molamola-business-setup.md",
+  "started_at": "2026-05-29T18:29:16.261Z",
+  "session_ids": [
+    "ses_18b0ce9a7ffeeJrZflF2c920Bp"
+  ],
+  "session_origins": {
+    "ses_18b0ce9a7ffeeJrZflF2c920Bp": "direct"
+  },
+  "plan_name": "molamola-business-setup",
+  "agent": "atlas",
+  "task_sessions": {
+    "todo:1": {
+      "task_key": "todo:1",
+      "task_label": "1",
+      "task_title": "**Initialize Git Repo and .gitignore**",
+      "session_id": "ses_18b005177ffesQB9vLMFGGEOTM",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "updated_at": "2026-05-29T18:59:35.124Z"
+    }
+  }
+}
