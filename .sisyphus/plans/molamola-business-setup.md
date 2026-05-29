@@ -371,7 +371,7 @@ Wave FINAL (After ALL tasks - 4 parallel reviews, then user okay):
   - Files: `documents/`
   - Pre-commit: none
 
-- [ ] 5. **Scaffold Beancount Ledger**
+- [x] 5. **Scaffold Beancount Ledger**
 
   **What to do**:
   - Create Beancount file structure in `beancount/`:
@@ -466,7 +466,7 @@ Wave FINAL (After ALL tasks - 4 parallel reviews, then user okay):
   - Files: `beancount/`
   - Pre-commit: none
 
-- [ ] 6. **Create Business Plan Templates**
+- [x] 6. **Create Business Plan Templates**
 
   **What to do**:
   - Create markdown templates in `plans/`:
@@ -528,7 +528,7 @@ Wave FINAL (After ALL tasks - 4 parallel reviews, then user okay):
   - Files: `plans/`
   - Pre-commit: none
 
-- [ ] 7. **Create Compliance and Banking Checklists**
+- [x] 7. **Create Compliance and Banking Checklists**
 
   **What to do**:
   - Create `compliance/florida-foreign-llc-checklist.md`:
