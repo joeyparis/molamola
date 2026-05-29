@@ -1,0 +1,10 @@
+; MolaMola Industries, LLC - Beancount Ledger
+; Event ticketing platform for nerd conventions
+; Single-member Delaware LLC
+
+option "operating_currency" "USD"
+
+include "commodities.bean"
+include "accounts.bean"
+include "transactions.bean"
+include "budgets.bean"

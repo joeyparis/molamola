@@ -141,7 +141,7 @@ Wave FINAL (After ALL tasks - 4 parallel reviews, then user okay):
 
 ## TODOs
 
-- [ ] 1. **Initialize Git Repo and .gitignore**
+- [x] 1. **Initialize Git Repo and .gitignore**
 
   **What to do**:
   - Run `git init` in `/Users/joey/Sites/MolaMola`
@@ -194,7 +194,7 @@ Wave FINAL (After ALL tasks - 4 parallel reviews, then user okay):
   - Files: `.gitignore`, `.git/`
   - Pre-commit: none
 
-- [ ] 2. **Create Directory Structure**
+- [x] 2. **Create Directory Structure**
 
   **What to do**:
   - Create directories:
@@ -259,7 +259,7 @@ Wave FINAL (After ALL tasks - 4 parallel reviews, then user okay):
   - Files: `README.md`, all new directories
   - Pre-commit: none
 
-- [ ] 3. **Write AGENTS.md**
+- [x] 3. **Write AGENTS.md**
 
   **What to do**:
   - Create `/Users/joey/Sites/MolaMola/AGENTS.md`
@@ -324,7 +324,7 @@ Wave FINAL (After ALL tasks - 4 parallel reviews, then user okay):
   - Files: `AGENTS.md`
   - Pre-commit: none
 
-- [ ] 4. **Organize Existing Documents**
+- [x] 4. **Organize Existing Documents**
 
   **What to do**:
   - Move existing PDFs into appropriate subdirectories:

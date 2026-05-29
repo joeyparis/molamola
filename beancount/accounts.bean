@@ -1,0 +1,38 @@
+; Account declarations for MolaMola Industries, LLC
+
+; Assets
+2026-02-24 open Assets:AccountsReceivable
+2026-02-24 open Assets:Equipment
+2026-02-24 open Assets:Software
+2026-05-29 open Assets:Bank:US:Chase:Checking
+2026-05-29 open Assets:Bank:US:Chase:Savings
+
+; Liabilities
+2026-02-24 open Liabilities:SalesTax:FL
+2026-02-24 open Liabilities:IncomeTax:Federal
+2026-02-24 open Liabilities:IncomeTax:State:DE
+2026-05-29 open Liabilities:CreditCard:Chase
+
+; Equity
+2026-02-24 open Equity:OpeningBalances
+2026-02-24 open Equity:OwnerDraws
+
+; Income
+2026-02-24 open Income:ServiceFees:TicketSales
+2026-02-24 open Income:ServiceFees:Platform
+2026-02-24 open Income:Interest
+
+; Expenses
+2026-02-24 open Expenses:Software:Hosting
+2026-02-24 open Expenses:Software:SaaS
+2026-02-24 open Expenses:Software:Development
+2026-02-24 open Expenses:Marketing:Advertising
+2026-02-24 open Expenses:Marketing:Events
+2026-02-24 open Expenses:Professional:Legal
+2026-02-24 open Expenses:Professional:Accounting
+2026-02-24 open Expenses:Office:Supplies
+2026-02-24 open Expenses:Travel
+2026-02-24 open Expenses:Meals
+2026-02-24 open Expenses:Insurance:Liability
+2026-02-24 open Expenses:Taxes:Franchise:DE
+2026-02-24 open Expenses:Review

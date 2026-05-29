@@ -18,6 +18,15 @@
       "agent": "Sisyphus-Junior",
       "category": "quick",
       "updated_at": "2026-05-29T18:59:35.124Z"
+    },
+    "todo:5": {
+      "task_key": "todo:5",
+      "task_label": "5",
+      "task_title": "**Scaffold Beancount Ledger**",
+      "session_id": "ses_18ae38420ffeDCmTuT0PhZaWxB",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "updated_at": "2026-05-29T19:31:02.513Z"
     }
   }
 }

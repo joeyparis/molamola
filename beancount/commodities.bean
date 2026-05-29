@@ -1,0 +1,6 @@
+; Commodity definitions
+
+; US Dollar
+commodity USD
+  name: "US Dollar"
+  asset-class: "currency"

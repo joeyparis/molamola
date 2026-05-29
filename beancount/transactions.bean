@@ -1,0 +1,7 @@
+; Transaction entries
+; Add transactions below as they occur
+
+; Example opening balance (uncomment and fill in when ready):
+; 2026-02-24 * "Initial capital contribution"
+;   Equity:OpeningBalances
+;   Assets:Bank:US:Chase:Checking
