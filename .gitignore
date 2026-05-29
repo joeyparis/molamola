@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Environment and credentials
+.env
+.env.*
+credentials*
+*.key
+*.pem
+
+# Beancount generated reports
+*.beanhub/
+import-data/
+
+# Temporary files
+*.tmp
+*.log
