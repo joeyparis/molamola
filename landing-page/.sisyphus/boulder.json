@@ -1,0 +1,49 @@
+{
+  "active_plan": "/Users/joey/Sites/MolaMola/landing-page/.sisyphus/plans/landing-page-creation.md",
+  "started_at": "2026-06-01T16:55:05.294Z",
+  "session_ids": [
+    "ses_17c2916c9ffeE1e2DFcl3dNLYN"
+  ],
+  "session_origins": {
+    "ses_17c2916c9ffeE1e2DFcl3dNLYN": "direct"
+  },
+  "plan_name": "landing-page-creation",
+  "agent": "atlas",
+  "task_sessions": {
+    "todo:1": {
+      "task_key": "todo:1",
+      "task_label": "1",
+      "task_title": "Scaffold Vite project in landing-page/",
+      "session_id": "ses_17be348c6ffewnA7O1bc42Q0zH",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "updated_at": "2026-06-01T16:56:21.396Z"
+    },
+    "todo:4": {
+      "task_key": "todo:4",
+      "task_label": "4",
+      "task_title": "Integrate template and customize styling",
+      "session_id": "ses_17bdfc9b6ffeAPFFmtXzCHGsHy",
+      "agent": "Sisyphus-Junior",
+      "category": "visual-engineering",
+      "updated_at": "2026-06-01T17:01:57.978Z"
+    },
+    "todo:7": {
+      "task_key": "todo:7",
+      "task_label": "7",
+      "task_title": "Verify public URL and Stripe requirements",
+      "session_id": "ses_17bdc7b48ffeZiAcJzvXWLSouN",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "updated_at": "2026-06-01T17:05:38.960Z"
+    },
+    "final-wave:f1": {
+      "task_key": "final-wave:f1",
+      "task_label": "F1",
+      "task_title": "**Visual QA Review** - `oracle`",
+      "session_id": "ses_17bd9e679ffe3pLmozzDUvFbbt",
+      "agent": "oracle",
+      "updated_at": "2026-06-01T17:10:18.859Z"
+    }
+  }
+}

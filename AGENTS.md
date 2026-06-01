@@ -13,11 +13,18 @@
 
 | Directory | Purpose |
 |-----------|---------|
+| `landing-page/` | Public-facing website for Stripe account verification |
 | `beancount/` | Beancount ledger (separate from personal BeanHub at ~/Sites/beancount/) |
 | `plans/` | Business plan documents |
 | `documents/` | Organized paperwork (incorporation, compliance, banking, contracts, tax) |
 | `compliance/` | Compliance checklists and trackers |
 | `banking/` | Banking prep and ongoing docs |
+
+## Landing Page
+
+Purpose: Bare minimum, decent-looking page satisfying Stripe requirements for new account setup. Describes what MolaMola does (event ticketing for nerd conventions) with business contact info.
+
+Tech: Vite (simple, fast dev server) or Astro (static site generation, minimal JS). Deploy via GitHub Pages, Cloudflare Pages, or similar static hosting.
 
 ## Beancount Conventions
 
@@ -31,16 +38,18 @@
 - No sensitive credentials (SSN, EIN, bank passwords, API keys) in plain text
 - No fake financial data in templates
 - Business and personal finances stay strictly separate
-- This is a document workspace, not a software project
+- Keep tech simple - this workspace is evolving into a tech workspace (landing page first, more to come)
 
-## Current Priorities (May 2026)
+## Current Priorities (June 2026)
 
-1. Florida Foreign LLC paperwork arrival
-2. Chase business bank account opening (blocked on #1)
-3. Business plan completion
-4. Expense tracking setup via Beancount
+1. Landing page creation for Stripe requirements
+2. Florida Foreign LLC paperwork arrival
+3. Chase business bank account opening (blocked on #2)
+4. Business plan completion
+5. Expense tracking setup via Beancount
 
 ## Reference
 
+- Workspace status and pending items: See `STATUS.md`
 - Personal BeanHub: `/Users/joey/Sites/beancount/` (patterns only, never merge)
 - Personal BeanHub uses Nix flake, `.beanhub/imports.yaml`, `import-data/` directory

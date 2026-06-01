@@ -1,0 +1,27 @@
+=== HTTP Status Checks ===
+HTML: 200
+CSS: 200
+JS: 200
+Image: 200
+
+=== Body Tag Check ===
+body tags found: 1
+
+=== CSS Link Check ===
+stylesheet links found: 2
+
+=== Asset File Count ===
+CSS files:        4
+JS files:        7
+Images:        7
+Fonts:       15
+SASS files:       30
+
+=== Build Test ===
+dist/assets/fa-solid-900-B6Axprfb.eot      203.03 kB
+dist/assets/fa-brands-400-cH1MgKbP.svg     747.93 kB │ gzip: 255.18 kB
+dist/assets/fa-solid-900-B4ZZ7kfP.svg      918.99 kB │ gzip: 257.13 kB
+dist/assets/index-Ca_RCT2S.css             101.07 kB │ gzip:  20.08 kB
+✓ built in 76ms
+
+=== Result: PASS ===
